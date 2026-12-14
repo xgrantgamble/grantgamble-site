@@ -24,6 +24,7 @@ The resume is private (shared on request or through application portals). There 
 Minimal and editorial. Navy #1B263B, emerald #00A86B (text on off-white uses #007A4D), off-white #F7F8F6, hairline #D5D9D2. Fonts: Lora (headings), IBM Plex Sans (body), IBM Plex Mono (labels), self-hosted through @fontsource. No contact form.
 
 ## Wording rules
+- Positioning: "Financial Analyst & Data Strategy Professional" everywhere, including page titles and descriptions. FinOps is a mid-to-long-term transition, not a current role, so don't present Grant as a FinOps professional. "Building toward FinOps and FP&A work" is fine on the About page.
 - Degree: "Bachelor's in Data Science" (B.A. track), minor in Business, expected December 2027.
 - Job title: Fraud Specialist II at Bayside Support Services, since April 2021.
 - PayFlow data is synthetic. Always label its results as simulated. Never show PayFlow figures on the homepage.
@@ -43,7 +44,6 @@ Minimal and editorial. Navy #1B263B, emerald #00A86B (text on off-white uses #00
 - PayFlow: dashboard image, problem statement, how it was evaluated beyond recall. Gets its own page later.
 - Analyses: Colab links once the notebooks run, data sources, findings; each gets a case-study page.
 - Confirm the six professional associations are current.
-- Home page `<title>` still says "FinOps & Data Strategy Professional" while the hero subtitle says "Financial Analyst & Data Strategy Professional". Pick one.
 - WordPress page list for the redirect map.
 
 ## Launch checklist
