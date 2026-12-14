@@ -15,7 +15,7 @@ The resume is private (shared on request or through application portals). There 
 | Name, tagline, intro, links, headshot | `src/data/site.ts` |
 | Projects and analyses | `src/data/projects.ts` |
 | TipRanks articles | `src/data/writing.ts` (add new ones at the top; `date` is optional) |
-| Earned certifications (not shown on pages; only used in page metadata) | `src/data/credentials.ts` |
+| Earned certifications (shown on About only, newest first; also used in page metadata) | `src/data/credentials.ts` |
 | Page-specific copy | `src/pages/*.astro` |
 | Old-URL redirects | `public/_redirects` |
 | Colors and type | `src/styles/global.css` (variables at the top) |
@@ -24,14 +24,17 @@ The resume is private (shared on request or through application portals). There 
 Minimal and editorial. Navy #1B263B, emerald #00A86B (text on off-white uses #007A4D), off-white #F7F8F6, hairline #D5D9D2. Fonts: Lora (headings), IBM Plex Sans (body), IBM Plex Mono (labels), self-hosted through @fontsource. No contact form.
 
 ## Wording rules
-- No certification list, no "Studied" list and no professional associations on the site (decided December 2026). Projects and writing carry the weight; certifications live on the resume and LinkedIn. The studied items (CompTIA A+/Network+/Security+, PMBOK 7th Edition, Machine Learning Foundations, Cloud FinOps 2nd Edition) can go in the master resume for tailoring.
-- If certifications ever return to the site, list only earned ones. PL-300, DP-900 and Google ACE are not in progress. The ASCM Credly badge is not shown.
+- Certifications appear on the About page only (newest first), not on the homepage. No "Studied" list, no professional associations and no Tech stack chips on the site (decided December 2026); the tech stack goes on the resume for roles with specific requirements, and the projects show it in use. The studied items (CompTIA A+/Network+/Security+, PMBOK 7th Edition, Machine Learning Foundations, Cloud FinOps 2nd Edition) can go in the master resume for tailoring.
+- List only earned certifications. PL-300, DP-900 and Google ACE are not in progress. The ASCM Credly badge is not shown.
 - Positioning: "Financial Analyst & Data Strategy Professional" everywhere, including page titles and descriptions. FinOps is a mid-to-long-term transition, not a current role, so don't present Grant as a FinOps professional. "Building toward FinOps and FP&A work" is fine on the About page.
 - Degree: "Bachelor's in Data Science" (B.A. track), minor in Business, expected December 2027.
 - Job title: Fraud Specialist II at Bayside Support Services, since April 2021.
 - PayFlow data is synthetic. Always label its results as simulated. Never show PayFlow figures on the homepage.
 - The two analyses (2027 MLB predictions, rent vs. buy in Las Vegas) are independent projects. Do not describe them as school or coursework projects. The U.S. debt/GDP notebook is deliberately not featured.
 - Compass is a sports analytics newsletter and MLB stats tracker for bettors, fantasy players and casual fans. MLB only for now; mention NFL, NHL and NBA only after they launch.
+- Homepage Selected work shows three featured projects: Compass, TipRanks, StrataSight. PayFlow stays on the Projects page only.
+- About's third focus area is "Financial analysis" (TipRanks stock analysis, fraud and billing analysis at Bayside). Do not claim financial modeling.
+- StrataSight copy describes the current weekly fintech brief (earnings calls, industry reports, news). It is a placeholder to rewrite once the newsletter's new direction is final.
 - Never use the word "signal" or "signals" in copy for or about Grant or StrataSight.
 - Call the TipRanks writing "stock analysis" (qualitative: outlook, risks, catalysts, analyst price targets), not "equity research". It is not financial modeling or quantitative work. StrataSight keeps "equity research reports" only as a description of its sources.
 - TipRanks and StrataSight articles stay on their home sites; the Writing page links out.

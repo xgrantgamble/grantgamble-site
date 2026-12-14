@@ -1,6 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import ContactBand from '../components/ContactBand.astro';
+import { earned } from '../data/credentials';
+
+const months = { Jan:1, Feb:2, Mar:3, Apr:4, May:5, Jun:6, Jul:7, Aug:8, Sep:9, Oct:10, Nov:11, Dec:12 } as Record<string, number>;
+const key = (d: string) => { const [m, y] = d.split(' '); return Number(y) * 12 + (months[m] ?? 0); };
+const certs = [...earned].sort((a, b) => key(b.date) - key(a.date));
 ---
 <Base
   title="About Grant Gamble | Financial Analyst & Data Strategy"
@@ -31,12 +36,26 @@ import ContactBand from '../components/ContactBand.astro';
         <div class="grid3">
           <div><h4>Data science &amp; analytics</h4><p>Python, SQL and Tableau for analysis, modeling and reporting.</p></div>
           <div><h4>Cloud infrastructure</h4><p>AWS, Azure and FinOps, tying cloud architecture to cost and business outcomes.</p></div>
-          <div><h4>Financial risk &amp; modeling</h4><p>Risk assessment, ROI analysis and fraud detection.</p></div>
+          <div><h4>Financial analysis</h4><p>Stock analysis for TipRanks covering outlook, risks and catalysts, and fraud and billing analysis at Bayside.</p></div>
         </div>
-        <div class="chips">
-          <span class="k">Tech stack</span>
-          {['Python', 'R', 'SQL', 'AWS', 'Excel / Power BI'].map((t) => <span>{t}</span>)}
-        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="credentials">
+    <div class="wrap">
+      <div class="side label">02 / Credentials</div>
+      <div class="main">
+        <h2 class="sec">Certifications</h2>
+        <ul class="list">
+          {certs.map((c) => (
+            <li>
+              <span class="co">{c.issuer}</span>
+              <span class="tt">{c.name}{c.code ? ` (${c.code})` : ''} · <a href={c.url}>Verify →</a></span>
+              <span class="dt">{c.date}</span>
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
   </section>
