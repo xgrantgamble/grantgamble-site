@@ -1,4 +1,4 @@
-// TipRanks articles. Add new ones at the top. `ticker` shows on the card tile; `date` is optional, month and year only (e.g. 'Dec 2026').
+// TipRanks articles. Add new ones at the top. The Writing page shows the newest 12 (SHOW in writing.astro); older ones stay here for the count. `ticker` shows on the card tile; `date` is optional, month and year only (e.g. 'Dec 2026').
 export interface Article { company: string; ticker: string; title: string; url: string; date?: string }
 
 export const tipranks: Article[] = [
