@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import ContactBand from '../components/ContactBand.astro';
 import { SITE } from '../data/site';
-import { earned, inProgress } from '../data/credentials';
+import { earned } from '../data/credentials';
 
 const work = [
   { tags: 'Machine learning · Fraud · Simulated data', title: 'PayFlow Commerce Fraud Detection Model', text: 'An end-to-end fraud detection model built with XGBoost and SQL on a simulated dataset of more than 14,000 payment transactions.', href: '/projects/#payflow', cta: 'See the project' },
@@ -49,7 +49,6 @@ const work = [
           </div>
         ))}
       </div>
-      <p class="inprog">In progress: {inProgress.join(', ')}.</p>
     </div>
   </section>
 

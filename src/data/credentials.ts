@@ -28,12 +28,6 @@ export const earned = [
   },
 ];
 
-export const inProgress = [
-  'Power BI Data Analyst Associate (PL-300)',
-  'Azure Data Fundamentals (DP-900)',
-  'Google Associate Cloud Engineer',
-];
-
 export const studied = [
   'CompTIA A+, Network+ and Security+',
   'PMBOK (7th Edition)',
