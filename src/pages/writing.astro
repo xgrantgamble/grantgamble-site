@@ -24,12 +24,19 @@ import { tipranks } from '../data/writing';
         <p class="tags">Equity research · Fintech · Cybersecurity · Data infrastructure</p>
         <h2 class="sec" style="margin-bottom:12px">TipRanks</h2>
         <p class="lede" style="margin:0 0 28px">Equity research articles on fintech, cybersecurity and data infrastructure companies. {tipranks.length} articles so far.</p>
-        <ul class="list">
+        <ul class="cards">
           {tipranks.map((a) => (
             <li>
-              <span class="co">{a.company}</span>
-              <a class="tt" href={a.url}>{a.title}</a>
-              {a.date && <span class="dt">{a.date}</span>}
+              <a class="card" href={a.url}>
+                <span class="tile" aria-hidden="true">
+                  <span class="tk">{a.ticker}</span>
+                  <span class="cn">{a.company}</span>
+                </span>
+                <span class="body">
+                  <span class="ct">{a.title}</span>
+                  {a.date && <span class="cd">{a.date}</span>}
+                </span>
+              </a>
             </li>
           ))}
         </ul>
