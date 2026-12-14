@@ -36,7 +36,7 @@ Minimal and editorial. Navy #1B263B, emerald #00A86B (text on off-white uses #00
 - TipRanks and StrataSight articles stay on their home sites; the Writing page links out.
 
 ## Search indexing (important)
-`INDEXABLE` in `src/data/site.ts` is `false`, which adds `noindex` to every page and blocks crawlers in `robots.txt`. Set it to `true` in the launch commit. If this is forgotten, the new site will never appear in search.
+`INDEXABLE` in `src/data/site.ts` is `true` as of launch (December 2026), so pages are indexable and `robots.txt` allows crawlers. Set it back to `false` only to hide a preview.
 
 ## Still open
 - Headshot (optional): set `SITE.headshot` in `src/data/site.ts`.

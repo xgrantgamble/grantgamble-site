@@ -1,6 +1,6 @@
 // Flip to true in the launch commit. While false, every page carries noindex
 // and robots.txt blocks crawlers, so the preview never competes with the live site.
-export const INDEXABLE = false;
+export const INDEXABLE = true;
 
 export const SITE = {
   name: 'Grant Gamble',
