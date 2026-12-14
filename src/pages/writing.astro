@@ -3,6 +3,10 @@ import Base from '../layouts/Base.astro';
 import ContactBand from '../components/ContactBand.astro';
 import { SITE } from '../data/site';
 import { tipranks } from '../data/writing';
+
+// Show only the newest articles; older ones stay in the data file and on TipRanks.
+const SHOW = 12;
+const latest = tipranks.slice(0, SHOW);
 ---
 <Base
   title="Writing | Grant Gamble"
@@ -23,9 +27,9 @@ import { tipranks } from '../data/writing';
       <div class="main">
         <p class="tags">Equity research · Fintech · Cybersecurity · Data infrastructure</p>
         <h2 class="sec" style="margin-bottom:12px">TipRanks</h2>
-        <p class="lede" style="margin:0 0 28px">Equity research articles on fintech, cybersecurity and data infrastructure companies. {tipranks.length} articles so far.</p>
+        <p class="lede" style="margin:0 0 28px">Equity research articles on fintech, cybersecurity and data infrastructure companies. Showing the {latest.length} most recent of {tipranks.length} articles.</p>
         <ul class="cards">
-          {tipranks.map((a) => (
+          {latest.map((a) => (
             <li>
               <a class="card" href={a.url}>
                 <span class="tile" aria-hidden="true">
@@ -40,7 +44,7 @@ import { tipranks } from '../data/writing';
             </li>
           ))}
         </ul>
-        <p style="margin:24px 0 0"><a href={SITE.links.tipranks}>All articles on TipRanks →</a></p>
+        <p style="margin:24px 0 0"><a href={SITE.links.tipranks}>Full archive on TipRanks →</a></p>
       </div>
     </div>
   </section>
