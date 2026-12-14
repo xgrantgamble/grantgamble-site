@@ -28,9 +28,9 @@ export const projects: Project[] = [
     tags: 'Machine learning · Fraud · SQL · Simulated data',
     summary:
       'An end-to-end fraud detection model built with XGBoost and SQL on a simulated dataset of more than 14,000 payment transactions. The write-up covers the data, the model and how it was evaluated.',
-    note: 'All data in this project is synthetic, so every result below is an illustration, not real recovery.',
+    note: 'All data in this project is synthetic, so every result below is an illustration, not real recovery. Results are from the held-out test set. The dashboard image shows full-dataset results, which include the transactions the model trained on, so its figures are higher.',
     results: [
-      { label: 'Fraud recall (simulated data)', value: '74%' },
+      { label: 'Fraud recall, held-out test set (simulated data)', value: '41%' },
       { label: 'Weekend fraud rate (simulated data)', value: '13.79%' },
       { label: 'Projected quarterly savings (simulated data)', value: '~$143K' },
     ],
