@@ -44,11 +44,10 @@ Minimal and editorial. Navy #1B263B, emerald #00A86B (text on off-white uses #00
 - PayFlow: dashboard image, problem statement, how it was evaluated beyond recall. Gets its own page later.
 - Analyses: Colab links once the notebooks run, data sources, findings; each gets a case-study page.
 - Confirm the six professional associations are current.
-- WordPress page list for the redirect map.
 
 ## Launch checklist
 1. Set `INDEXABLE = true`.
-2. Add every old WordPress URL to `public/_redirects` (301s).
+2. Old WordPress URLs are already in `public/_redirects` (from the live sitemaps: /, /projects/, /resume/, /insights/, /project/mlb-stats/). Re-check the live sitemaps for new pages before launch.
 3. Swap only the website DNS records in Cloudflare. Leave the MX records alone, then send a test email to grant@grantgamble.io.
 4. Redirect `www` to the main domain with a Cloudflare redirect rule (`_redirects` cannot do domain-level redirects).
 5. Verify the site in Google Search Console and submit `/sitemap-index.xml`.
