@@ -1,3 +1,9 @@
+import type { ImageMetadata } from 'astro';
+import payflowImg from '../assets/projects/payflow-fraud-dashboard.png';
+import compassImg from '../assets/projects/compass.png';
+import mlbImg from '../assets/projects/mlb-predictions.png';
+import housingImg from '../assets/projects/rent-vs-own.png';
+
 // One entry per project. Optional fields are shown only when filled in.
 export interface Project {
   id: string;
@@ -5,6 +11,8 @@ export interface Project {
   tags: string;
   summary: string;
   note?: string;
+  // Optional picture shown beside the title and summary. Alt text is required with it.
+  image?: { src: ImageMetadata; alt: string };
   results?: { label: string; value: string }[];
   links: { label: string; href: string }[];
   status?: 'soon';
@@ -16,12 +24,13 @@ export const projects: Project[] = [
   {
     id: 'payflow',
     title: 'PayFlow Commerce Fraud Detection Model',
+    image: { src: payflowImg, alt: 'Power BI dashboard titled Fraud & Risk Analysis, showing model accuracy, fraud missed, false positive cost, a fraud-by-category bar chart and a confusion matrix, all from simulated data' },
     tags: 'Machine learning · Fraud · SQL · Simulated data',
     summary:
       'An end-to-end fraud detection model built with XGBoost and SQL on a simulated dataset of more than 14,000 payment transactions. The write-up covers the data, the model and how it was evaluated.',
-    note: 'All data in this project is synthetic, so every result below is an illustration, not real recovery.',
+    note: 'All data in this project is synthetic, so every result below is an illustration, not real recovery. Results are from the held-out test set. The dashboard image shows full-dataset results, which include the transactions the model trained on, so its recall and savings figures are higher.',
     results: [
-      { label: 'Fraud recall (simulated data)', value: '74%' },
+      { label: 'Fraud recall, held-out test set (simulated data)', value: '41%' },
       { label: 'Weekend fraud rate (simulated data)', value: '13.79%' },
       { label: 'Projected quarterly savings (simulated data)', value: '~$143K' },
     ],
@@ -30,6 +39,7 @@ export const projects: Project[] = [
   {
     id: 'compass',
     title: 'Compass',
+    image: { src: compassImg, alt: 'Compass logo' },
     tags: 'Sports analytics · Newsletter · Python',
     summary:
       'A sports analytics newsletter and MLB stats tracker for bettors, fantasy players and casual fans, with rolling 7-, 14- and 28-day batting, starting-pitching and bullpen tables. It adds benchmarks, rank momentum and ERA–FIP context.',
@@ -41,6 +51,7 @@ export const projects: Project[] = [
   {
     id: 'mlb-predictions',
     title: '2027 MLB fantasy baseball predictions',
+    image: { src: mlbImg, alt: 'Bar chart of average miss in fantasy points: model 79 vs repeat-last-year 92 for batters, and 89 vs 103 for pitchers' },
     tags: 'Python · scikit-learn · Jupyter · Colab',
     summary:
       'A ridge regression model that predicts 2027 fantasy baseball points from six seasons of Baseball Savant data. It is backtested against a repeat-last-year baseline, checked for calibration, and used to rank a 2027 top 100. The write-up shows where the model is overconfident, not just where it works.',
@@ -58,6 +69,7 @@ export const projects: Project[] = [
   {
     id: 'las-vegas-housing',
     title: 'Rent or buy in Las Vegas?',
+    image: { src: housingImg, alt: 'Line chart of net worth over 30 years in today\'s dollars: renting and investing reaches $1.72 million, owning reaches $556 thousand' },
     tags: 'Python · Jupyter · Colab',
     summary:
       'A month-by-month model that compares renting and investing against buying a typical Las Vegas home, using current Zillow home values and rents and the latest mortgage rate. It then tests how fragile the answer is with sensitivity grids, break-even points, a tax comparison and 5,000 randomized return paths.',

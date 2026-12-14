@@ -1,10 +1,16 @@
 ---
+import { Image } from 'astro:assets';
 import type { Project } from '../data/projects';
 interface Props { p: Project; heading?: 'h2' | 'h3' }
 const { p, heading = 'h3' } = Astro.props;
 const H = heading;
 ---
-<article class="item" id={p.id}>
+<article class:list={['item', p.image && 'has-shot']} id={p.id}>
+  {p.image && (
+    <figure class="shot">
+      <Image src={p.image.src} alt={p.image.alt} width={680} loading="lazy" />
+    </figure>
+  )}
   <p class="tags">{p.tags}</p>
   <H>{p.title}</H>
   <p>{p.summary}</p>
