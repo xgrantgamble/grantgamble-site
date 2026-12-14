@@ -3,8 +3,8 @@ import Base from '../../layouts/Base.astro';
 import ContactBand from '../../components/ContactBand.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import { projects } from '../../data/projects';
-const main = projects.filter((p) => !p.status);
-const analyses = projects.filter((p) => p.status);
+const main = projects.filter((p) => p.section !== 'analysis');
+const analyses = projects.filter((p) => p.section === 'analysis');
 ---
 <Base
   title="Projects | Grant Gamble"
