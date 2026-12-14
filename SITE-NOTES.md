@@ -1,0 +1,60 @@
+# grantgamble.io — site notes
+
+Read this first in any new session. It records the decisions behind the site so they don't have to be re-explained.
+
+## What this is
+A static Astro site for Grant Gamble, deployed on Cloudflare (Workers static assets) from this repo. It replaces the WordPress site on Hostinger. No CMS: content lives in plain files under `src/data/` and `src/pages/`.
+
+## Site map
+Home · Projects · Writing · About · Contact. Every page opens with a two-sentence summary for skimmers, then goes deeper below.
+The resume is private (shared on request or through application portals). There is no Resume page or PDF; `/resume/` redirects to `/about/`. The footer and contact band say "Resume available on request."
+
+## Where content lives
+| To change | Edit |
+|---|---|
+| Name, tagline, intro, links, headshot | `src/data/site.ts` |
+| Projects and analyses | `src/data/projects.ts` |
+| TipRanks articles | `src/data/writing.ts` (add new ones at the top; `date` is optional) |
+| Certifications, in progress, studied, associations | `src/data/credentials.ts` |
+| Page-specific copy | `src/pages/*.astro` |
+| Old-URL redirects | `public/_redirects` |
+| Colors and type | `src/styles/global.css` (variables at the top) |
+
+## Design
+Minimal and editorial. Navy #1B263B, emerald #00A86B (text on off-white uses #007A4D), off-white #F7F8F6, hairline #D5D9D2. Fonts: Lora (headings), IBM Plex Sans (body), IBM Plex Mono (labels), self-hosted through @fontsource. No contact form.
+
+## Wording rules
+- Degree: "Bachelor's in Data Science" (B.A. track), minor in Business, expected December 2027.
+- Job title: Fraud Specialist II at Bayside Support Services, since April 2021.
+- PayFlow data is synthetic. Always label its results as simulated. Never show PayFlow figures on the homepage.
+- The two analyses (U.S. budget, Las Vegas housing) are independent projects. Do not describe them as school or coursework projects.
+- Compass is a sports analytics newsletter and MLB stats tracker for bettors, fantasy players and casual fans. MLB only for now; mention NFL, NHL and NBA only after they launch.
+- Never use the word "signal" or "signals" in copy for or about Grant or StrataSight.
+- TipRanks and StrataSight articles stay on their home sites; the Writing page links out.
+
+## Search indexing (important)
+`INDEXABLE` in `src/data/site.ts` is `false`, which adds `noindex` to every page and blocks crawlers in `robots.txt`. Set it to `true` in the launch commit. If this is forgotten, the new site will never appear in search.
+
+## Still open
+- Headshot (optional): set `SITE.headshot` in `src/data/site.ts`.
+- TipRanks publish dates: fill `date` on each article in `src/data/writing.ts`.
+- Compass: stats tracker link if public, a sample screenshot, which repo to link.
+- StrataSight: two or three issues to feature.
+- PayFlow: dashboard image, problem statement, how it was evaluated beyond recall. Gets its own page later.
+- Analyses: Colab links once the notebooks run, data sources, findings; each gets a case-study page.
+- Confirm the six professional associations are current.
+- Home page `<title>` still says "FinOps & Data Strategy Professional" while the hero subtitle says "Financial Analyst & Data Strategy Professional". Pick one.
+- WordPress page list for the redirect map.
+
+## Launch checklist
+1. Set `INDEXABLE = true`.
+2. Add every old WordPress URL to `public/_redirects` (301s).
+3. Swap only the website DNS records in Cloudflare. Leave the MX records alone, then send a test email to grant@grantgamble.io.
+4. Redirect `www` to the main domain with a Cloudflare redirect rule (`_redirects` cannot do domain-level redirects).
+5. Verify the site in Google Search Console and submit `/sitemap-index.xml`.
+6. Watch Search Console for 404s for two weeks, then cancel Hostinger after taking a final WordPress backup.
+7. Update LinkedIn, GitHub, TipRanks, StrataSight and Compass bios to the final URLs.
+
+## Commands
+`npm run dev` local server · `npm run build` build to `dist/` · `npm run deploy` build and deploy with Wrangler.
+Needs Node 22.23.4 or newer (see `.nvmrc`).

@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import ContactBand from '../components/ContactBand.astro';
+import { SITE } from '../data/site';
+import { earned, inProgress } from '../data/credentials';
+
+const work = [
+  { tags: 'Machine learning · Fraud · Simulated data', title: 'PayFlow Commerce Fraud Detection Model', text: 'An end-to-end fraud detection model built with XGBoost and SQL on a simulated dataset of more than 14,000 payment transactions.', href: '/projects/#payflow', cta: 'See the project' },
+  { tags: 'Sports analytics · Newsletter', title: 'Compass', text: 'A sports analytics newsletter and MLB stats tracker for bettors, fantasy players and casual fans, with rolling 7-, 14- and 28-day tables.', href: '/projects/#compass', cta: 'See the project' },
+  { tags: 'Equity research · Fintech · Cybersecurity', title: 'TipRanks', text: 'Equity research articles on fintech, cybersecurity and data infrastructure companies, from Visa to Palo Alto Networks.', href: '/writing/#tipranks', cta: 'See the articles' },
+  { tags: 'Newsletter · Earnings · SEC filings', title: 'StrataSight Research', text: 'Deep-dive analysis of the tech stack, synthesized from earnings calls, SEC filings and equity research reports.', href: '/writing/#stratasight', cta: 'See the archive' },
+];
+---
+<Base
+  title="Grant Gamble | FinOps & Data Strategy Professional"
+  description="FinOps and data strategy professional with AWS, CFA Institute and IMA credentials. Projects in fraud analytics, sports analytics and equity research."
+  path="/"
+>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="eyebrow">{SITE.eyebrow}</p>
+        <h1>{SITE.name}</h1>
+        <p class="sub">{SITE.tagline}</p>
+        <p class="intro">{SITE.intro}</p>
+        <div class="btns">
+          <a class="btn" href="/projects/">View projects</a>
+          <a class="btn ghost" href={`mailto:${SITE.email}`}>Get in touch</a>
+        </div>
+        <div class="social">
+          <a href={SITE.links.linkedin}>LinkedIn</a>
+          <a href={SITE.links.github}>GitHub</a>
+          <a href={SITE.links.x}>X</a>
+        </div>
+      </div>
+      {SITE.headshot && <img src={SITE.headshot} alt="Portrait of Grant Gamble" width="280" />}
+    </div>
+  </section>
+
+  <section class="band certs" aria-labelledby="certs-h">
+    <div class="wrap">
+      <p class="label" id="certs-h">Certifications</p>
+      <div class="cert-row">
+        {earned.map((c) => (
+          <div class="cert">
+            <div class="name">{c.name}</div>
+            <div class="meta">{c.issuer} · {c.date}</div>
+            <a class="verify" href={c.url}>Verify →</a>
+          </div>
+        ))}
+      </div>
+      <p class="inprog">In progress: {inProgress.join(', ')}.</p>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="side label">01 / Selected work</div>
+      <div class="main">
+        {work.map((w) => (
+          <article class="item">
+            <p class="tags">{w.tags}</p>
+            <h3>{w.title}</h3>
+            <p>{w.text}</p>
+            <div class="links"><a href={w.href}>{w.cta} →</a></div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="side label">02 / Background</div>
+      <div class="main">
+        <p class="lede" style="margin:0">Fraud Specialist II at Bayside Support Services since April 2021, and an independent financial writer for TipRanks. I'm finishing a Bachelor's in Data Science at Nevada State University, expected December 2027.</p>
+        <p style="margin:16px 0 0"><a href="/about/">More about me →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <ContactBand />
+</Base>

@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+import ContactBand from '../components/ContactBand.astro';
+import { SITE } from '../data/site';
+import { tipranks } from '../data/writing';
+---
+<Base
+  title="Writing | Grant Gamble"
+  description="Equity research for TipRanks, the StrataSight Research archive and the Compass sports analytics newsletter, by Grant Gamble."
+  path="/writing/"
+>
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Writing</p>
+      <h1 class="page-title">Published work</h1>
+      <p class="summary">Equity research on fintech, cybersecurity and data infrastructure companies, a newsletter archive on the tech stack, and a daily MLB newsletter. Articles stay on their home sites, and each entry below links straight to them.</p>
+    </div>
+  </section>
+
+  <section class="section" id="tipranks">
+    <div class="wrap">
+      <div class="side label">01 / TipRanks</div>
+      <div class="main">
+        <p class="tags">Equity research · Fintech · Cybersecurity · Data infrastructure</p>
+        <h2 class="sec" style="margin-bottom:12px">TipRanks</h2>
+        <p class="lede" style="margin:0 0 28px">Equity research articles on fintech, cybersecurity and data infrastructure companies. {tipranks.length} articles so far.</p>
+        <ul class="list">
+          {tipranks.map((a) => (
+            <li>
+              <span class="co">{a.company}</span>
+              <a class="tt" href={a.url}>{a.title}</a>
+              {a.date && <span class="dt">{a.date}</span>}
+            </li>
+          ))}
+        </ul>
+        <p style="margin:24px 0 0"><a href={SITE.links.tipranks}>All articles on TipRanks →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stratasight">
+    <div class="wrap">
+      <div class="side label">02 / StrataSight</div>
+      <div class="main">
+        <p class="tags">Newsletter · Earnings · SEC filings · Archive</p>
+        <h2 class="sec" style="margin-bottom:12px">StrataSight Research</h2>
+        <p class="lede" style="margin:0">Deep-dive analysis of the tech stack, synthesized from earnings calls, SEC filings and equity research reports.</p>
+        <p style="margin:16px 0 0;font-family:var(--mono);font-size:14px">Archive · last published July 2026</p>
+        <p style="margin:16px 0 0"><a href={SITE.links.stratasight}>Read StrataSight →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="compass">
+    <div class="wrap">
+      <div class="side label">03 / Compass</div>
+      <div class="main">
+        <p class="tags">Newsletter · Sports analytics · MLB</p>
+        <h2 class="sec" style="margin-bottom:12px">Compass newsletter</h2>
+        <p class="lede" style="margin:0">MLB game recaps with starting-pitcher lines, top performers and rolling stats for all 30 teams, for bettors, fantasy players and casual fans.</p>
+        <p style="margin:16px 0 0"><a href={SITE.links.compass}>Read Compass →</a> &nbsp; <a href="/projects/#compass">About the project →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <ContactBand />
+</Base>

@@ -1,0 +1,23 @@
+---
+import type { Project } from '../data/projects';
+interface Props { p: Project; heading?: 'h2' | 'h3' }
+const { p, heading = 'h3' } = Astro.props;
+const H = heading;
+---
+<article class="item" id={p.id}>
+  <p class="tags">{p.tags}</p>
+  <H>{p.title}</H>
+  <p>{p.summary}</p>
+  {p.note && <p class="note">{p.note}</p>}
+  {p.results && (
+    <ul class="stats">
+      {p.results.map((r) => <li><strong>{r.value}</strong><span>{r.label}</span></li>)}
+    </ul>
+  )}
+  {p.status === 'soon' && <span class="soon">Write-up and notebook coming soon</span>}
+  {p.links.length > 0 && (
+    <div class="links">
+      {p.links.map((l) => <a href={l.href}>{l.label} →</a>)}
+    </div>
+  )}
+</article>

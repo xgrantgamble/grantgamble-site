@@ -1,0 +1,57 @@
+// One entry per project. Optional fields are shown only when filled in.
+export interface Project {
+  id: string;
+  title: string;
+  tags: string;
+  summary: string;
+  note?: string;
+  results?: { label: string; value: string }[];
+  links: { label: string; href: string }[];
+  status?: 'soon';
+}
+
+export const projects: Project[] = [
+  {
+    id: 'payflow',
+    title: 'PayFlow Commerce Fraud Detection Model',
+    tags: 'Machine learning · Fraud · SQL · Simulated data',
+    summary:
+      'An end-to-end fraud detection model built with XGBoost and SQL on a simulated dataset of more than 14,000 payment transactions. The write-up covers the data, the model and how it was evaluated.',
+    note: 'All data in this project is synthetic, so every result below is an illustration, not real recovery.',
+    results: [
+      { label: 'Fraud recall (simulated data)', value: '74%' },
+      { label: 'Weekend fraud rate (simulated data)', value: '13.79%' },
+      { label: 'Projected quarterly savings (simulated data)', value: '~$143K' },
+    ],
+    links: [{ label: 'GitHub', href: 'https://github.com/xgrantgamble/payflow-fraud-detection' }],
+  },
+  {
+    id: 'compass',
+    title: 'Compass',
+    tags: 'Sports analytics · Newsletter · Python',
+    summary:
+      'A sports analytics newsletter and MLB stats tracker for bettors, fantasy players and casual fans, with rolling 7-, 14- and 28-day batting, starting-pitching and bullpen tables. It adds benchmarks, rank momentum and ERA–FIP context.',
+    links: [
+      { label: 'Read the newsletter', href: 'https://compassnewsletter.beehiiv.com/' },
+      { label: 'GitHub', href: 'https://github.com/xgrantgamble/compassIssues' },
+    ],
+  },
+  {
+    id: 'us-budget',
+    title: 'U.S. budget analysis',
+    tags: 'Python · Jupyter',
+    summary:
+      'An independent analysis of U.S. budget data, written up as a short case study: the question, the data, the method and what it found.',
+    links: [],
+    status: 'soon',
+  },
+  {
+    id: 'las-vegas-housing',
+    title: 'Las Vegas housing analysis',
+    tags: 'Python · Jupyter',
+    summary:
+      'An independent analysis of Las Vegas housing data, written up as a short case study: the question, the data, the method and what it found.',
+    links: [],
+    status: 'soon',
+  },
+];
