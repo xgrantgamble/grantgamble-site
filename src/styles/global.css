@@ -74,6 +74,7 @@ h1, h2, h3, h4 { font-family: var(--serif); font-weight: 600; color: var(--navy)
 .section .wrap { display: flex; flex-wrap: wrap; gap: 24px 48px; }
 .section .side { flex: 0 0 180px; }
 .section .main { flex: 1 1 560px; min-width: 0; }
+.section .side .logo { display: block; width: 150px; max-width: 100%; height: auto; }
 .item { padding: 40px 0; border-top: 1px solid var(--hairline); }
 .item:first-child { padding-top: 0; border-top: 0; }
 .item:last-child { padding-bottom: 0; }
