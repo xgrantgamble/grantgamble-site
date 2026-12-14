@@ -4,5 +4,7 @@
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page"
-  }
+  },
+  // Needed for `wrangler preview`, which Cloudflare runs on pull request branches. An empty block is enough.
+  "previews": {}
 }
