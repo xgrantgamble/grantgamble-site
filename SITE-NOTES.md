@@ -33,6 +33,7 @@ Minimal and editorial. Navy #1B263B, emerald #00A86B (text on off-white uses #00
 - The two analyses (U.S. budget, Las Vegas housing) are independent projects. Do not describe them as school or coursework projects.
 - Compass is a sports analytics newsletter and MLB stats tracker for bettors, fantasy players and casual fans. MLB only for now; mention NFL, NHL and NBA only after they launch.
 - Never use the word "signal" or "signals" in copy for or about Grant or StrataSight.
+- Call the TipRanks writing "stock analysis" (qualitative: outlook, risks, catalysts, analyst price targets), not "equity research". It is not financial modeling or quantitative work. StrataSight keeps "equity research reports" only as a description of its sources.
 - TipRanks and StrataSight articles stay on their home sites; the Writing page links out.
 
 ## Search indexing (important)
