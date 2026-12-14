@@ -3,6 +3,9 @@ import Base from '../layouts/Base.astro';
 import ContactBand from '../components/ContactBand.astro';
 import { SITE } from '../data/site';
 import { tipranks } from '../data/writing';
+import { Image } from 'astro:assets';
+import strataLogo from '../assets/stratasight-logo.png';
+import compassLogo from '../assets/compass-logo.png';
 
 // Show only the newest articles; older ones stay in the data file and on TipRanks.
 const SHOW = 12;
@@ -51,7 +54,10 @@ const latest = tipranks.slice(0, SHOW);
 
   <section class="section" id="stratasight">
     <div class="wrap">
-      <div class="side label">02 / StrataSight</div>
+      <div class="side">
+        <p class="label" style="margin:0 0 20px">02 / StrataSight</p>
+        <Image class="logo" src={strataLogo} alt="StrataSight logo" width={150} />
+      </div>
       <div class="main">
         <p class="tags">Newsletter · Earnings · SEC filings · Archive</p>
         <h2 class="sec" style="margin-bottom:12px">StrataSight Research</h2>
@@ -64,7 +70,10 @@ const latest = tipranks.slice(0, SHOW);
 
   <section class="section" id="compass">
     <div class="wrap">
-      <div class="side label">03 / Compass</div>
+      <div class="side">
+        <p class="label" style="margin:0 0 20px">03 / Compass</p>
+        <Image class="logo" src={compassLogo} alt="Compass logo" width={150} />
+      </div>
       <div class="main">
         <p class="tags">Newsletter · Sports analytics · MLB</p>
         <h2 class="sec" style="margin-bottom:12px">Compass newsletter</h2>
