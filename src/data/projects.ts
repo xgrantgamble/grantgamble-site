@@ -8,6 +8,8 @@ export interface Project {
   results?: { label: string; value: string }[];
   links: { label: string; href: string }[];
   status?: 'soon';
+  // Which section of the Projects page the card sits in. Defaults to 'work'.
+  section?: 'work' | 'analysis';
 }
 
 export const projects: Project[] = [
@@ -37,13 +39,21 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: 'us-budget',
-    title: 'U.S. budget analysis',
-    tags: 'Python · Jupyter',
+    id: 'mlb-predictions',
+    title: '2027 MLB fantasy baseball predictions',
+    tags: 'Python · scikit-learn · Jupyter · Colab',
     summary:
-      'An independent analysis of U.S. budget data, written up as a short case study: the question, the data, the method and what it found.',
-    links: [],
-    status: 'soon',
+      'A ridge regression model that predicts 2027 fantasy baseball points from six seasons of Baseball Savant data. It is backtested against a repeat-last-year baseline, checked for calibration, and used to rank a 2027 top 100. The write-up shows where the model is overconfident, not just where it works.',
+    results: [
+      { label: 'Batters: average miss, model vs baseline', value: '79 vs 92 pts' },
+      { label: 'Pitchers: average miss, model vs baseline', value: '89 vs 103 pts' },
+      { label: 'Over-projection of top picks', value: '~48 pts' },
+    ],
+    links: [
+      { label: 'Open in Colab', href: 'https://colab.research.google.com/github/xgrantgamble/grantgamble-site/blob/main/notebooks/mlb-2027-predictions/mlb-2027-predictions.ipynb' },
+      { label: 'View on GitHub', href: 'https://github.com/xgrantgamble/grantgamble-site/tree/main/notebooks/mlb-2027-predictions' },
+    ],
+    section: 'analysis',
   },
   {
     id: 'las-vegas-housing',
@@ -53,5 +63,6 @@ export const projects: Project[] = [
       'An independent analysis of Las Vegas housing data, written up as a short case study: the question, the data, the method and what it found.',
     links: [],
     status: 'soon',
+    section: 'analysis',
   },
 ];
