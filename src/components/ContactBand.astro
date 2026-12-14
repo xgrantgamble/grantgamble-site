@@ -1,0 +1,15 @@
+---
+import { SITE } from '../data/site';
+---
+<section class="band contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <h2 id="contact-h">Get in touch</h2>
+    <p>The best way to reach me is by email at {SITE.email}. Resume available on request.</p>
+    <div class="btns">
+      <a class="btn" href={`mailto:${SITE.email}`}>Email me</a>
+      <a class="btn ghost" href={SITE.links.linkedin}>LinkedIn</a>
+      <a class="btn ghost" href={SITE.links.github}>GitHub</a>
+      <a class="btn ghost" href={SITE.links.x}>X</a>
+    </div>
+  </div>
+</section>

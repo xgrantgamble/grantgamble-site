@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import ContactBand from '../../components/ContactBand.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import { projects } from '../../data/projects';
+const main = projects.filter((p) => !p.status);
+const analyses = projects.filter((p) => p.status);
+---
+<Base
+  title="Projects | Grant Gamble"
+  description="Fraud detection, sports analytics and data analysis projects by Grant Gamble, with methods, results and code."
+  path="/projects/"
+>
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Projects</p>
+      <h1 class="page-title">Things I've built</h1>
+      <p class="summary">A fraud detection model, a sports analytics newsletter with its own stats tracker, and independent analyses of public data. Each one links to its code, and the write-ups cover the question, the data and the method.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="side label">01 / Work</div>
+      <div class="main">
+        {main.map((p) => <ProjectCard p={p} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="analyses">
+    <div class="wrap">
+      <div class="side label">02 / Analyses</div>
+      <div class="main">
+        {analyses.map((p) => <ProjectCard p={p} />)}
+      </div>
+    </div>
+  </section>
+
+  <ContactBand />
+</Base>
