@@ -33,7 +33,7 @@ Minimal and editorial. Navy #1B263B, emerald #00A86B (text on off-white uses #00
 - The two analyses (2027 MLB predictions, rent vs. buy in Las Vegas) are independent projects. Do not describe them as school or coursework projects. The U.S. debt/GDP notebook is deliberately not featured.
 - Compass is a sports analytics newsletter and MLB stats tracker for bettors, fantasy players and casual fans. MLB only for now; mention NFL, NHL and NBA only after they launch.
 - Homepage Selected work shows three featured projects: Compass, TipRanks, StrataSight. PayFlow stays on the Projects page only.
-- About's third focus area is "Financial analysis" (TipRanks stock analysis, fraud and billing analysis at Bayside). Do not claim financial modeling.
+- About has two focus areas (Data science & analytics; Financial analysis). The Cloud infrastructure card was removed: no cloud or FinOps work yet, so FinOps is only stated as a direction ("building toward FP&A and FinOps work"). Add it back once he has real cloud work. Financial modeling is not claimed until he has started it. The Financial analysis card covers TipRanks stock analysis and fraud and billing analysis at Bayside.
 - StrataSight copy describes the current weekly fintech brief (earnings calls, industry reports, news). It is a placeholder to rewrite once the newsletter's new direction is final.
 - Never use the word "signal" or "signals" in copy for or about Grant or StrataSight.
 - Call the TipRanks writing "stock analysis" (qualitative: outlook, risks, catalysts, analyst price targets), not "equity research". It is not financial modeling or quantitative work. StrataSight keeps "equity research reports" only as a description of its sources.

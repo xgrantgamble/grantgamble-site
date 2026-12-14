@@ -7,9 +7,9 @@ export const SITE = {
   url: 'https://grantgamble.io',
   email: 'grant@grantgamble.io',
   tagline: 'Financial Analyst & Data Strategy Professional',
-  eyebrow: 'Finance · Data science · Cloud',
+  eyebrow: 'Finance · Data science · Analytics',
   intro:
-    'I work where finance, data science and business strategy meet, with a focus on FP&A, risk management and financial analysis. I use financial modeling and modern data tools to connect cloud and data infrastructure to business decisions.',
+    'I work where finance, data science and business strategy meet. I analyze fraud and billing data, write stock analysis for TipRanks and build data projects in Python and SQL, and I\'m building toward FP&A and FinOps work.',
   links: {
     linkedin: 'https://www.linkedin.com/in/xgrantgamble',
     github: 'https://github.com/xgrantgamble',
