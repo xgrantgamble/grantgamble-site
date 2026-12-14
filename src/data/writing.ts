@@ -1,7 +1,10 @@
-// TipRanks articles. Add new ones at the top. `ticker` shows on the card tile; `date` is optional (e.g. 'Dec 2026').
+// TipRanks articles. Add new ones at the top. `ticker` shows on the card tile; `date` is optional, month and year only (e.g. 'Dec 2026').
 export interface Article { company: string; ticker: string; title: string; url: string; date?: string }
 
 export const tipranks: Article[] = [
+  { company: 'Snowflake', ticker: 'SNOW', title: "Snowflake (SNOW) Is One of AI's Clearest Software Winners", url: 'https://www.tipranks.com/news/article/snowflake-snow-is-one-of-ais-clearest-software-winners', date: 'Dec 2026' },
+  { company: 'CrowdStrike', ticker: 'CRWD', title: 'CrowdStrike Stock (CRWD) Looks Too Expensive After Climbing More Than 500%', url: 'https://www.tipranks.com/news/article/crowdstrike-stock-crwd-looks-too-expensive-after-climbing-more-than-500', date: 'Dec 2026' },
+  { company: 'AMD', ticker: 'AMD', title: "AMD's Blockbuster Q3 Report Is Getting Lost in the Pullback", url: 'https://www.tipranks.com/news/article/amds-blockbuster-q3-report-is-getting-lost-in-the-pullback', date: 'Nov 2026' },
   { company: 'Amazon', ticker: 'AMZN', title: "Amazon's (AMZN) Post-Earnings Rebound Creates an Interesting Buying Opportunity", url: 'https://www.tipranks.com/news/article/amazons-amzn-post-earnings-rebound-creates-an-interesting-buying-opportunity' },
   { company: 'Meta', ticker: 'META', title: 'Meta Stock Sell-Off Looks Like an Overreaction', url: 'https://www.tipranks.com/news/meta-stock-sell-off-looks-like-an-overreaction' },
   { company: 'Dell', ticker: 'DELL', title: 'Dell Stock (DELL) Can Keep Climbing as Demand Grows', url: 'https://www.tipranks.com/news/dell-stock-dell-can-keep-climbing-as-demand-grows' },
