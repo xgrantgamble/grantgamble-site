@@ -1,5 +1,10 @@
-# Old WordPress URLs. Add any others from the WordPress page-list export.
+# Old WordPress URLs, from the live sitemaps (page-sitemap.xml and project-sitemap.xml).
+# / and /projects/ keep the same address, so they need no rule.
 /resume /about/ 301
 /resume/ /about/ 301
 /insights /writing/ 301
 /insights/ /writing/ 301
+/project /projects/ 301
+/project/ /projects/ 301
+/project/mlb-stats /projects/ 301
+/project/mlb-stats/ /projects/ 301
