@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import ContactBand from '../components/ContactBand.astro';
-import { earned, inProgress, studied, associations } from '../data/credentials';
+import { earned, studied, associations } from '../data/credentials';
 ---
 <Base
   title="About Grant Gamble | Financial Analyst & Data Strategy"
@@ -55,9 +55,7 @@ import { earned, inProgress, studied, associations } from '../data/credentials';
             </li>
           ))}
         </ul>
-        <h3 class="mini">In progress</h3>
-        <p class="plain">{inProgress.join(' · ')}</p>
-        <h3 class="mini" style="margin-top:28px">Studied</h3>
+        <h3 class="mini">Studied</h3>
         <p class="plain">{studied.join(' · ')}</p>
         <h3 class="mini" style="margin-top:28px">Professional associations</h3>
         <p class="plain">{associations.join(' · ')}</p>
