@@ -27,19 +27,3 @@ export const earned = [
     url: 'https://certification.wallstreetprep.com/86b3b748-b962-4961-a0b5-d6583bdd6ef5#acc.ENWlmZ3C',
   },
 ];
-
-export const studied = [
-  'CompTIA A+, Network+ and Security+',
-  'PMBOK (7th Edition)',
-  "Machine Learning Foundations (O'Reilly)",
-  "Cloud FinOps, 2nd Edition (O'Reilly)",
-];
-
-export const associations = [
-  'AFCOM',
-  'ISACA',
-  'ASCM',
-  'American Statistical Association',
-  'Financial Management Association',
-  'Institute of Management Accountants',
-];

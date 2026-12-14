@@ -109,8 +109,6 @@ h1, h2, h3, h4 { font-family: var(--serif); font-weight: 600; color: var(--navy)
 .chips { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .chips span { font-family: var(--mono); font-size: 13px; color: var(--navy); border: 1px solid var(--navy); padding: 4px 10px; border-radius: 2px; }
 .chips .k { border: 0; padding: 0; margin-right: 6px; color: var(--muted-2); }
-.mini { margin: 56px 0 12px; font-family: var(--mono); font-weight: 500; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
-.plain { margin: 0; font-size: 15px; line-height: 1.7; color: var(--muted); }
 h2.sec { font-size: 36px; line-height: 1.2; margin: 0 0 32px; }
 h3.sub2 { font-size: 26px; line-height: 1.25; margin: 56px 0 24px; }
 

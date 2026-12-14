@@ -24,6 +24,7 @@ The resume is private (shared on request or through application portals). There 
 Minimal and editorial. Navy #1B263B, emerald #00A86B (text on off-white uses #007A4D), off-white #F7F8F6, hairline #D5D9D2. Fonts: Lora (headings), IBM Plex Sans (body), IBM Plex Mono (labels), self-hosted through @fontsource. No contact form.
 
 ## Wording rules
+- No "Studied" list and no professional associations on the site. The focus is projects and writing. The studied items (CompTIA A+/Network+/Security+, PMBOK 7th Edition, Machine Learning Foundations, Cloud FinOps 2nd Edition) can go in the master resume for tailoring.
 - Only list certifications that are earned. PL-300, DP-900 and Google ACE are not in progress, so they stay off the site. The ASCM Credly badge is not shown.
 - Positioning: "Financial Analyst & Data Strategy Professional" everywhere, including page titles and descriptions. FinOps is a mid-to-long-term transition, not a current role, so don't present Grant as a FinOps professional. "Building toward FinOps and FP&A work" is fine on the About page.
 - Degree: "Bachelor's in Data Science" (B.A. track), minor in Business, expected December 2027.
@@ -44,7 +45,6 @@ Minimal and editorial. Navy #1B263B, emerald #00A86B (text on off-white uses #00
 - StrataSight: two or three issues to feature.
 - PayFlow: dashboard image, problem statement, how it was evaluated beyond recall. Gets its own page later.
 - Analyses: Colab links once the notebooks run, data sources, findings; each gets a case-study page.
-- Confirm the six professional associations are current.
 
 ## Launch checklist
 1. Set `INDEXABLE = true`.
