@@ -57,12 +57,19 @@ export const projects: Project[] = [
   },
   {
     id: 'las-vegas-housing',
-    title: 'Las Vegas housing analysis',
-    tags: 'Python · Jupyter',
+    title: 'Rent or buy in Las Vegas?',
+    tags: 'Python · Jupyter · Colab',
     summary:
-      'An independent analysis of Las Vegas housing data, written up as a short case study: the question, the data, the method and what it found.',
-    links: [],
-    status: 'soon',
+      'A month-by-month model that compares renting and investing against buying a typical Las Vegas home, using current Zillow home values and rents and the latest mortgage rate. It then tests how fragile the answer is with sensitivity grids, break-even points, a tax comparison and 5,000 randomized return paths.',
+    results: [
+      { label: 'Renter lead after 30 years (today\'s $, before tax)', value: '$1.16M' },
+      { label: 'Stock return where owning catches up', value: '~5%/yr' },
+      { label: 'Random paths where the owner wins', value: '~1 in 10' },
+    ],
+    links: [
+      { label: 'Open in Colab', href: 'https://colab.research.google.com/github/xgrantgamble/grantgamble-site/blob/main/notebooks/rent-vs-own-las-vegas/rent-vs-own-las-vegas.ipynb' },
+      { label: 'View on GitHub', href: 'https://github.com/xgrantgamble/grantgamble-site/tree/main/notebooks/rent-vs-own-las-vegas' },
+    ],
     section: 'analysis',
   },
 ];
