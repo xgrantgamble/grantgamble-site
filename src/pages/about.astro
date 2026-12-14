@@ -1,11 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 import ContactBand from '../components/ContactBand.astro';
-import { earned } from '../data/credentials';
 ---
 <Base
   title="About Grant Gamble | Financial Analyst & Data Strategy"
-  description="Fraud and billing analyst in Las Vegas with AWS, CFA Institute and IMA credentials, finishing a data science degree at Nevada State University."
+  description="Fraud specialist in Las Vegas who works with billing, risk and data, writes stock analysis for TipRanks and is finishing a Bachelor's in Data Science at Nevada State University."
   path="/about/"
 >
   <section class="page-head">
@@ -24,6 +23,7 @@ import { earned } from '../data/credentials';
           <div><dt>Now</dt><dd>Fraud Specialist II at Bayside Support Services since April 2021. Recovered over $120,000 a year in fraud losses through pattern recognition and data analysis, with over 98% accuracy on high-volume billing.</dd></div>
           <div><dt>Earlier</dt><dd>Promotions Ambassador at Park MGM, Las Vegas, January 2018 to March 2020.</dd></div>
           <div><dt>Freelance</dt><dd>Independent financial writer for TipRanks. <a href="/writing/#tipranks">See the articles →</a></dd></div>
+          <div><dt>Projects</dt><dd>A fraud detection model on simulated data, the Compass sports analytics newsletter and MLB stats tracker, and two independent analyses of public data: 2027 MLB predictions and rent vs. buy in Las Vegas. <a href="/projects/">See the projects →</a></dd></div>
           <div><dt>Education</dt><dd>Nevada State University, Bachelor's in Data Science, minor in Business. Expected December 2027.<br />Coursework: statistical modeling, economics, calculus, linear algebra, programming and database management.</dd></div>
         </dl>
 
@@ -37,24 +37,6 @@ import { earned } from '../data/credentials';
           <span class="k">Tech stack</span>
           {['Python', 'R', 'SQL', 'AWS', 'Excel / Power BI'].map((t) => <span>{t}</span>)}
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="credentials">
-    <div class="wrap">
-      <div class="side label">02 / Credentials</div>
-      <div class="main">
-        <h2 class="sec">Certifications</h2>
-        <ul class="list">
-          {earned.map((c) => (
-            <li>
-              <span class="co">{c.issuer}</span>
-              <span class="tt">{c.name}{c.code ? ` (${c.code})` : ''} · <a href={c.url}>Verify →</a></span>
-              <span class="dt">{c.date}</span>
-            </li>
-          ))}
-        </ul>
       </div>
     </div>
   </section>

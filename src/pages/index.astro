@@ -2,7 +2,6 @@
 import Base from '../layouts/Base.astro';
 import ContactBand from '../components/ContactBand.astro';
 import { SITE } from '../data/site';
-import { earned } from '../data/credentials';
 
 const work = [
   { tags: 'Machine learning · Fraud · Simulated data', title: 'PayFlow Commerce Fraud Detection Model', text: 'An end-to-end fraud detection model built with XGBoost and SQL on a simulated dataset of more than 14,000 payment transactions.', href: '/projects/#payflow', cta: 'See the project' },
@@ -13,7 +12,7 @@ const work = [
 ---
 <Base
   title="Grant Gamble | Financial Analyst & Data Strategy Professional"
-  description="Financial analyst and data strategy professional with AWS, CFA Institute and IMA credentials. Projects in fraud analytics, sports analytics and stock analysis."
+  description="Financial analyst and data strategy professional in Las Vegas. Projects in fraud analytics, sports analytics and data analysis, plus stock analysis for TipRanks."
   path="/"
 >
   <section class="hero">
@@ -34,21 +33,6 @@ const work = [
         </div>
       </div>
       {SITE.headshot && <img src={SITE.headshot} alt="Portrait of Grant Gamble" width="280" />}
-    </div>
-  </section>
-
-  <section class="band certs" aria-labelledby="certs-h">
-    <div class="wrap">
-      <p class="label" id="certs-h">Certifications</p>
-      <div class="cert-row">
-        {earned.map((c) => (
-          <div class="cert">
-            <div class="name">{c.name}</div>
-            <div class="meta">{c.issuer} · {c.date}</div>
-            <a class="verify" href={c.url}>Verify →</a>
-          </div>
-        ))}
-      </div>
     </div>
   </section>
 
