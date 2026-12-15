@@ -26,7 +26,7 @@ Minimal and editorial. Navy #1B263B, emerald #00A86B (text on off-white uses #00
 ## Wording rules
 - Certifications appear on the About page only (newest first), not on the homepage. No "Studied" list, no professional associations and no Tech stack chips on the site (decided December 2026); the tech stack goes on the resume for roles with specific requirements, and the projects show it in use. The studied items (CompTIA A+/Network+/Security+, PMBOK 7th Edition, Machine Learning Foundations, Cloud FinOps 2nd Edition) can go in the master resume for tailoring.
 - List only earned certifications. PL-300, DP-900 and Google ACE are not in progress. The ASCM Credly badge is not shown.
-- Positioning: "Financial Analyst & Data Strategy Professional" everywhere, including page titles and descriptions. FinOps is a mid-to-long-term transition, not a current role, so don't present Grant as a FinOps professional. "Building toward FinOps and FP&A work" is fine on the About page.
+- Positioning: "Financial & Data Analyst" everywhere (changed from "Financial Analyst & Data Strategy Professional" in December 2026, because "data strategy" is a senior title), including page titles and descriptions. FinOps is a mid-to-long-term transition, not a current role, so don't present Grant as a FinOps professional. "Building toward FinOps and FP&A work" is fine on the About page.
 - Degree: "Bachelor's in Data Science" (B.A. track), minor in Business, expected December 2027.
 - Job title: Fraud Specialist II at Bayside Support Services, since April 2021.
 - PayFlow data is synthetic. Always label its results as simulated. Never show PayFlow figures on the homepage.
