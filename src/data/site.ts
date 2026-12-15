@@ -6,7 +6,7 @@ export const SITE = {
   name: 'Grant Gamble',
   url: 'https://grantgamble.io',
   email: 'grant@grantgamble.io',
-  tagline: 'Financial Analyst & Data Strategy Professional',
+  tagline: 'Financial & Data Analyst',
   eyebrow: 'Finance · Data science · Analytics',
   intro:
     'I work where finance, data science and business strategy meet, and I\'m building toward FP&A. I\'ve built a three-statement financial model and a fraud detection model, I write stock analysis for TipRanks, and I analyze fraud and billing data at Bayside.',
