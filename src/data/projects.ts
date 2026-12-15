@@ -23,12 +23,12 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 'payflow',
-    title: 'PayFlow Commerce Fraud Detection Model',
+    title: 'PayFlow Commerce Fraud Detection and Financial Model',
     image: { src: payflowImg, alt: 'Power BI dashboard titled Fraud & Risk Analysis, showing model accuracy, fraud missed, false positive cost, a fraud-by-category bar chart and a confusion matrix, all from simulated data' },
-    tags: 'Machine learning · Fraud · SQL · Simulated data',
+    tags: 'Machine learning · Fraud · SQL · Excel · Power BI · Simulated data',
     summary:
-      'An end-to-end fraud detection model built with XGBoost and SQL on a simulated dataset of more than 14,000 payment transactions. The write-up covers the data, the model and how it was evaluated.',
-    note: 'All data in this project is synthetic, so every result below is an illustration, not real recovery. Results are from the held-out test set. The dashboard image shows full-dataset results, which include the transactions the model trained on, so its recall and savings figures are higher.',
+      'An end-to-end fraud detection model built with XGBoost and SQL on a simulated dataset of more than 14,000 payment transactions. The write-up covers the data, the model and how it was evaluated. The repo also holds a linked three-statement Excel model (income statement, balance sheet and cash flow) with budget-vs-actual variance analysis and a Q1 2025 forecast, and a two-page Power BI report.',
+    note: 'All data in this project is synthetic, so every result below, and every figure in the Excel model, is an illustration, not real recovery. Results are from the held-out test set. The dashboard image shows full-dataset results, which include the transactions the model trained on, so its recall and savings figures are higher.',
     results: [
       { label: 'Fraud recall, held-out test set (simulated data)', value: '41%' },
       { label: 'Weekend fraud rate (simulated data)', value: '13.79%' },

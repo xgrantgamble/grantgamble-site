@@ -9,7 +9,7 @@ export const SITE = {
   tagline: 'Financial Analyst & Data Strategy Professional',
   eyebrow: 'Finance · Data science · Analytics',
   intro:
-    'I work where finance, data science and business strategy meet. I analyze fraud and billing data, write stock analysis for TipRanks and build data projects in Python and SQL, and I\'m building toward FP&A and FinOps work.',
+    'I work where finance, data science and business strategy meet, and I\'m building toward FP&A. I\'ve built a three-statement financial model and a fraud detection model, I write stock analysis for TipRanks, and I analyze fraud and billing data at Bayside.',
   links: {
     linkedin: 'https://www.linkedin.com/in/xgrantgamble',
     github: 'https://github.com/xgrantgamble',
