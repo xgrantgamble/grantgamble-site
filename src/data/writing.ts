@@ -2,6 +2,7 @@
 export interface Article { company: string; ticker: string; title: string; url: string; date?: string }
 
 export const tipranks: Article[] = [
+  { company: 'Marvell', ticker: 'MRVL', title: 'Marvell (MRVL) Is Growing Fast, but Investors Still Have Concerns', url: 'https://www.tipranks.com/news/article/marvell-mrvl-is-growing-fast-but-investors-still-have-concerns', date: 'Dec 2026' },
   { company: 'Snowflake', ticker: 'SNOW', title: "Snowflake (SNOW) Is One of AI's Clearest Software Winners", url: 'https://www.tipranks.com/news/article/snowflake-snow-is-one-of-ais-clearest-software-winners', date: 'Dec 2026' },
   { company: 'CrowdStrike', ticker: 'CRWD', title: 'CrowdStrike Stock (CRWD) Looks Too Expensive After Climbing More Than 500%', url: 'https://www.tipranks.com/news/article/crowdstrike-stock-crwd-looks-too-expensive-after-climbing-more-than-500', date: 'Dec 2026' },
   { company: 'AMD', ticker: 'AMD', title: "AMD's Blockbuster Q3 Report Is Getting Lost in the Pullback", url: 'https://www.tipranks.com/news/article/amds-blockbuster-q3-report-is-getting-lost-in-the-pullback', date: 'Nov 2026' },
