@@ -46,7 +46,6 @@ export const projects: Project[] = [
     links: [
       { label: 'Read the newsletter', href: 'https://compassnewsletter.beehiiv.com/' },
       { label: 'Browse the editions', href: 'https://compassissues-production.up.railway.app/' },
-      { label: 'NFL stats tracker', href: 'https://tracker-web-production-140c6150.up.railway.app/nfl' },
       { label: 'GitHub', href: 'https://github.com/xgrantgamble/compassIssues' },
     ],
   },
