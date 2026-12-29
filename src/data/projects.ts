@@ -40,11 +40,13 @@ export const projects: Project[] = [
     id: 'compass',
     title: 'Compass',
     image: { src: compassImg, alt: 'Compass logo' },
-    tags: 'Sports analytics · Newsletter · Python',
+    tags: 'Sports analytics · Newsletter · Python · Postgres',
     summary:
-      'A sports analytics newsletter and MLB stats tracker for bettors, fantasy players and casual fans, with rolling 7-, 14- and 28-day batting, starting-pitching and bullpen tables. It adds benchmarks, rank momentum and ERA–FIP context.',
+      'Game recaps and stat trackers for MLB, NFL, NBA and NHL, built for bettors, fantasy players and casual fans. Python picks the teams and computes every number, Claude writes the short blurbs, and each blurb is fact-checked before it is published. The editions include rolling team tables and injury logs, and the web app keeps a season archive for each sport.',
     links: [
       { label: 'Read the newsletter', href: 'https://compassnewsletter.beehiiv.com/' },
+      { label: 'Browse the editions', href: 'https://compassissues-production.up.railway.app/' },
+      { label: 'NFL stats tracker', href: 'https://tracker-web-production-140c6150.up.railway.app/nfl' },
       { label: 'GitHub', href: 'https://github.com/xgrantgamble/compassIssues' },
     ],
   },
