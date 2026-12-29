@@ -31,7 +31,7 @@ Minimal and editorial. Navy #1B263B, emerald #00A86B (text on off-white uses #00
 - Job title: Fraud Specialist II at Bayside Support Services, since April 2021.
 - PayFlow data is synthetic. Always label its results as simulated. Never show PayFlow figures on the homepage.
 - The two analyses (2027 MLB predictions, rent vs. buy in Las Vegas) are independent projects. Do not describe them as school or coursework projects. The U.S. debt/GDP notebook is deliberately not featured.
-- Compass is a sports analytics newsletter and MLB stats tracker for bettors, fantasy players and casual fans. MLB only for now; mention NFL, NHL and NBA only after they launch.
+- Compass covers MLB, NFL, NBA and NHL (all launched December 2026): recaps on Beehiiv and the web archive (compassissues-production.up.railway.app), plus stat trackers. It is for bettors, fantasy players and casual fans. The pipeline lives in the private `compass` repo; `compassIssues` only hosts the editions.
 - Homepage Selected work shows three featured projects: Compass, TipRanks, StrataSight. PayFlow stays on the Projects page only.
 - Positioning (December 2026): About and the homepage lead with where he is headed (FP&A) and what he can do (three-statement model, fraud detection model, stock analysis), with Bayside as supporting evidence, not the headline. The PayFlow Excel model is built (linked 3-statement model, variance analysis, Q1 2025 forecast) so modeling can be claimed, always labeled simulated.
 - Bayside wording (December 2026): he communicates fraud trends to senior management but does not quantify them, and his policy recommendations led to department policy updates. Never say he quantifies financial impact. Keep the $120,000 a year and 98% claims as they are.
